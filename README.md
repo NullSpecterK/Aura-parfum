@@ -1,7 +1,6 @@
 # AURA Parfum
 
-**Autor:** Kaiky Yoshio Ono Marins  
-**Categoria:** Projeto de marca / e-commerce  
+**Categoria:** Projeto de marca / e-commerce
 **Status:** Repositório inicial
 
 ## Sobre
@@ -16,5 +15,3 @@ Este repositório está reservado para o projeto AURA Parfum. Na versão atual, 
 - Registrar instruções de instalação e execução.
 
 O repositório permanece identificado como projeto em preparação para não apresentar funcionalidades que ainda não estão publicadas.
-
-© 2026 Kaiky Yoshio Ono Marins.
